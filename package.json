@@ -1,0 +1,17 @@
+{
+  "name": "breakingbad-api",
+  "version": "1.0.0",
+  "description": "Breaking Bad Random Dialogue API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["breakingbad", "api", "express", "quotes"],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
